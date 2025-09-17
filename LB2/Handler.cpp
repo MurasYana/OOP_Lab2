@@ -24,9 +24,11 @@ int main() {
 	a.whitdrawMoney(1000);
 	a.toString();
 	b.read();
+	b.display();
 	b.downloadMoney(2500);
 	b.whitdrawMoney(500);
 	b.toString();
+
 
 
 

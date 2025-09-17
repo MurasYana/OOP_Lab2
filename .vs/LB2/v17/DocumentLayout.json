@@ -7,12 +7,12 @@
       "RelativeMoniker": "D:0:0:{BDE06E0D-3959-438D-9B6F-2152166DD84D}|LB2\\LB2.vcxproj|solutionrelative:LB2\\Handler.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BDE06E0D-3959-438D-9B6F-2152166DD84D}|LB2\\LB2.vcxproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\\u041B\u0430\u0431\u0438 \u043A\u043E\u0434\\LB2\\LB2\\Bankomat.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{BDE06E0D-3959-438D-9B6F-2152166DD84D}|LB2\\LB2.vcxproj|solutionrelative:LB2\\Bankomat.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{BDE06E0D-3959-438D-9B6F-2152166DD84D}|LB2\\LB2.vcxproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\\u041B\u0430\u0431\u0438 \u043A\u043E\u0434\\LB2\\LB2\\Bankomat.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{BDE06E0D-3959-438D-9B6F-2152166DD84D}|LB2\\LB2.vcxproj|solutionrelative:LB2\\Bankomat.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDE06E0D-3959-438D-9B6F-2152166DD84D}|LB2\\LB2.vcxproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\\u041B\u0430\u0431\u0438 \u043A\u043E\u0434\\LB2\\LB2\\Bankomat.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BDE06E0D-3959-438D-9B6F-2152166DD84D}|LB2\\LB2.vcxproj|solutionrelative:LB2\\Bankomat.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -32,36 +32,34 @@
               "RelativeDocumentMoniker": "LB2\\Handler.cpp",
               "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\\u041B\u0430\u0431\u0438 \u043A\u043E\u0434\\LB2\\LB2\\Handler.cpp",
               "RelativeToolTip": "LB2\\Handler.cpp",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAiAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-09-11T08:37:38.85Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "Bankomat.cpp",
               "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\\u041B\u0430\u0431\u0438 \u043A\u043E\u0434\\LB2\\LB2\\Bankomat.cpp",
               "RelativeDocumentMoniker": "LB2\\Bankomat.cpp",
               "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\\u041B\u0430\u0431\u0438 \u043A\u043E\u0434\\LB2\\LB2\\Bankomat.cpp",
               "RelativeToolTip": "LB2\\Bankomat.cpp",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAEgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAADAAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-09-11T08:46:34.645Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-11T08:46:34.645Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Bankomat.h",
               "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\\u041B\u0430\u0431\u0438 \u043A\u043E\u0434\\LB2\\LB2\\Bankomat.h",
               "RelativeDocumentMoniker": "LB2\\Bankomat.h",
               "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\\u041B\u0430\u0431\u0438 \u043A\u043E\u0434\\LB2\\LB2\\Bankomat.h",
               "RelativeToolTip": "LB2\\Bankomat.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAATAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2025-09-11T08:38:41.071Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-11T08:38:41.071Z"
             }
           ]
         },
